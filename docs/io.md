@@ -71,7 +71,9 @@
 |------|-------------|
 | arn | Amazon Resource Name (ARN) of VPC |
 | custom\_nacl\_ids | Map of custom NACL IDs keyed by name suffix. |
+| gateway\_vpc\_endpoint\_ids | Map of Gateway VPC Endpoint IDs. |
 | igw\_id | The ID of the Internet Gateway. |
+| interface\_vpc\_endpoint\_ids | Map of Interface VPC Endpoint IDs. |
 | ipv6\_cidr\_block | The IPv6 CIDR block. |
 | ipv6\_cidr\_block\_network\_border\_group | The IPv6 Network Border Group Zone name |
 | ipv6\_egress\_only\_igw\_id | The ID of the egress-only Internet Gateway |
