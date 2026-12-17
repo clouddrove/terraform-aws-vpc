@@ -1,5 +1,5 @@
 provider "aws" {
-  region = "us-west-1"
+  region = "ca-central-1"
 }
 
 locals {
